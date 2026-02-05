@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Background CSS</title>
+    <style media="screen">
+        /* Pengaturan umum untuk semua elemen div */
+        div {
+            width: 80%;
+            margin: 0 auto;
+            height: 100px;
+            border: 1px solid #000; /* Tambahan agar batas div terlihat jelas */
+            margin-bottom: 10px;    /* Jarak antar kotak */
+        }
+
+        /* 1. Latar belakang warna solid */
+        .bgcolor { 
+            background-color: #ff4533; 
+        }
+
+        /* 2. Latar belakang gambar */
+        .bgimage { 
+            background-image: url("batako.jpg"); 
+        }
+
+        /* 3. Pengaturan posisi background dan shorthand property */
+        .bgposition {
+            height: 350px;
+            background: url("logo.png") #820004 no-repeat left;
+        }
+
+        /* 4. Gradasi linear (dari kiri ke kanan) */
+        .gradient1 { 
+            background: linear-gradient(to right, red, yellow, green); 
+        }
+
+        /* 5. Gradasi linear (standar atas ke bawah) */
+        .gradient2 { 
+            background: linear-gradient(red, yellow, green); 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bgcolor">
+        <h1 align="center">Background Color</h1>
+    </div>
+
+    <div class="bgimage">
+        <h1 align="center">Background Image</h1>
+    </div>
+
+    <div class="bgposition">
+        <h1 align="center">Background Position</h1>
+    </div>
+
+    <div class="gradient1">
+        <h1 align="center">Gradient Background</h1>
+    </div>
+
+    <div class="gradient2">
+        <h1 align="center">Gradient Background</h1>
+    </div>
+
+</body>
+</html>
